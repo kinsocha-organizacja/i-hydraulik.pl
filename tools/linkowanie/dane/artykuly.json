@@ -30,5 +30,6 @@
   "naprawa-baterii-nawannowej": { "miejsce": "Targówek", "potwierdzone": true },
   "wymiana-baterii-wannowej-umywalkowej": { "miejsce": "Białołęka", "potwierdzone": true },
   "korek-click-clack-nie-dziala": { "miejsce": "Rembertów", "potwierdzone": true },
-  "pomporozdrabniacz-wc-nie-dziala": { "miejsce": "Bemowo", "potwierdzone": true }
+  "pomporozdrabniacz-wc-nie-dziala": { "miejsce": "Bemowo", "potwierdzone": true },
+  "wymiana-baterii-gastronomicznej": { "miejsce": "Białołęka", "potwierdzone": true }
 }

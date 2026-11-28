@@ -1,6 +1,6 @@
 {
   "hydraulikanin": { "miejsce": "Anin", "anchor": "w Aninie", "kafle": ["slabe-cisnienie-wody-zatkany-zawor-antyskazeniowy", "jak-zgrzewac-rury-z-polipropylenu-ppr"] },
-  "hydraulikbialoleka": { "miejsce": "Białołęka", "anchor": "na Białołęce", "kafle": ["wymiana-baterii-wannowej-umywalkowej", "montaz-pralki-w-nowym-mieszkaniu"] },
+  "hydraulikbialoleka": { "miejsce": "Białołęka", "anchor": "na Białołęce", "kafle": ["wymiana-baterii-gastronomicznej", "wymiana-baterii-wannowej-umywalkowej"] },
   "hydraulikbemowo": { "miejsce": "Bemowo", "anchor": "na Bemowie", "kafle": [] },
   "hydraulikbielany": { "miejsce": "Bielany", "anchor": "na Bielanach", "kafle": [] },
   "hydraulikochota": { "miejsce": "Ochota", "anchor": "na Ochocie", "kafle": ["cieknacy-zawor-katowy-wymiana-bez-ukrecenia-rury-ppr", "woda-ze-zmywarki-wybila-do-zlewu-po-remoncie"] },
