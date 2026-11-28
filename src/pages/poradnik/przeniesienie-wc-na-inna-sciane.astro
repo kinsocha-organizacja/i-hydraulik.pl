@@ -1,0 +1,231 @@
+---
+import PoradnikLayout from "../../layouts/PoradnikLayout.astro";
+
+const title = "Przeniesienie WC na inną ścianę: ile metrów od pionu?";
+const h1 = "Czy można przenieść WC na inną ścianę?";
+const description =
+  "Miskę WC można przenieść, jeśli rura 110 mm dojdzie do pionu ze spadkiem. Zwykłe podejście może mieć do 4 m, a wentylowane do 10 m.";
+
+const faq = [
+  {
+    q: "Ile metrów od pionu może stać miska WC?",
+    a: "Według normy PN-EN 12056-2 zwykłe podejście, bez wentylacji, może mieć do 4 metrów. Podejście z zaworem napowietrzającym albo z przewodem wentylacyjnym może mieć do 10 metrów. Starsza norma PN-92/B-01707 dopuszcza bez wentylacji tylko 1 metr.",
+  },
+  {
+    q: "Jaki spadek musi mieć rura od miski WC?",
+    a: "Norma PN-EN 12056-2 wymaga co najmniej 1% dla podejścia bez wentylacji i 0,5% dla wentylowanego. Rurę 110 mm układa się zwykle ze spadkiem 2%, czyli 2 cm na każdy metr.",
+  },
+  {
+    q: "Czy do przeniesienia WC trzeba podnosić podłogę?",
+    a: "Przy krótkiej trasie zwykle nie. Miska podwieszana na stelażu ma odpływ wyżej niż kompakt stojący na podłodze i to wystarcza na spadek. Przy długiej trasie odpływ musi wypaść jeszcze wyżej, więc pod miską robi się podest albo podnosi się podłogę w części łazienki.",
+  },
+  {
+    q: "Czy przeniesienie WC w bloku trzeba zgłaszać administracji?",
+    a: "Rura od miski do pionu należy do mieszkania. Pion z trójnikiem jest częścią wspólną budynku. Jeśli przeniesienie miski wymaga wymiany trójnika albo wpięcia się w pion w innym miejscu, zgłasza się to administracji przed rozpoczęciem prac.",
+  },
+  {
+    q: "Co zrobić, gdy miska ma stanąć dalej, niż pozwala spadek?",
+    a: "Zostaje pomporozdrabniacz, który tłoczy ścieki rurą do pionu. Urządzenie potrzebuje gniazdka i dostępu do serwisu. Czy w Twojej łazience wystarczy zwykła rura, ocenię po zdjęciach i wymiarach: 511 323 123.",
+  },
+];
+
+const articleLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: h1,
+  description,
+  author: { "@type": "Organization", name: "i Hydraulik" },
+  publisher: {
+    "@type": "Organization",
+    name: "i Hydraulik",
+    logo: { "@type": "ImageObject", url: "https://i-hydraulik.pl/favicon.svg" },
+  },
+  mainEntityOfPage: "https://i-hydraulik.pl/poradnik/przeniesienie-wc-na-inna-sciane",
+  datePublished: "2026-11-28T23:47:26+01:00",
+  dateModified: "2026-11-28T23:47:26+01:00",
+};
+
+const faqLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faq.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
+---
+
+<PoradnikLayout title={title} description={description}>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(articleLd)} />
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(faqLd)} />
+
+  <div class="article-wrap">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Ścieżka">
+        <a href="/">Start</a> <span>/</span>
+        <a href="/poradnik">Poradnik</a> <span>/</span>
+        <span>Przeniesienie WC na inną ścianę</span>
+      </nav>
+
+      <article class="article">
+        <span class="article__tag">Kanalizacja</span>
+        <h1>{h1}</h1>
+        <p class="article__lead">
+          Tak, pod warunkiem że rura od miski dojdzie do pionu ze spadkiem. O tym, jak daleko od pionu może stanąć miska, decydują trzy rzeczy: długość rury, wysokość odpływu i liczba kolan po drodze. Granice podają normy.
+        </p>
+
+        <div class="article__content">
+          <p>
+            Miskę WC łączy z pionem rura o średnicy 110 mm. Mówi się na ten odcinek podejście. Ścieki płyną nim same, bez pompy, więc rura musi na całej długości opadać w stronę pionu. Miska ma własne podejście. Umywalki, wanny ani pralki się do niego nie podłącza.
+          </p>
+
+          <h2>Ile metrów od pionu może stanąć miska WC</h2>
+          <p>
+            Norma PN-EN 12056-2, którą powołują Warunki Techniczne dla budynków, dzieli podejścia na niewentylowane i wentylowane. Niewentylowane to zwykła rura od miski do pionu. Może mieć najwyżej 4 metry długości i trzy kolana 90°. Kolana przy samej misce się do nich nie wlicza. Odpływ miski może leżeć najwyżej metr nad miejscem włączenia do pionu, a spadek rury nie może być mniejszy niż 1%.
+          </p>
+          <p>
+            Podejście wentylowane ma dodatkowy przewód wentylacyjny albo zawór napowietrzający. Może mieć do 10 metrów, a liczba kolan nie jest ograniczona. Różnica wysokości może sięgać 3 metrów. Minimalny spadek to 0,5%.
+          </p>
+          <p>
+            Starsza polska norma PN-92/B-01707 jest ostrzejsza. Według niej niewentylowane podejście do miski nie może być oddalone od pionu o więcej niż metr. Stąd zasada, którą powtarza wielu hydraulików: miska do metra od pionu.
+          </p>
+          <div class="limity-wrap">
+            <table class="limity">
+              <thead>
+                <tr>
+                  <th scope="col">Podejście do miski WC</th>
+                  <th scope="col">Długość</th>
+                  <th scope="col">Kolana 90°</th>
+                  <th scope="col">Spadek</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Bez wentylacji, PN-92/B-01707</th>
+                  <td>do 1 m</td>
+                  <td>norma nie podaje</td>
+                  <td>norma nie podaje</td>
+                </tr>
+                <tr>
+                  <th scope="row">Bez wentylacji, PN-EN 12056-2</th>
+                  <td>do 4 m</td>
+                  <td>najwyżej 3</td>
+                  <td>co najmniej 1%</td>
+                </tr>
+                <tr>
+                  <th scope="row">Z wentylacją, PN-EN 12056-2</th>
+                  <td>do 10 m</td>
+                  <td>bez ograniczeń</td>
+                  <td>co najmniej 0,5%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            W praktyce wygląda to tak. Do metra od pionu miskę przestawia się bez dodatkowych elementów. Między 1 a 4 metrami zwykła rura wystarczy, jeśli zmieszczą się spadek i kolana. Powyżej 4 metrów podejście trzeba wentylować.
+          </p>
+
+          <h2>Po co długiemu podejściu wentylacja</h2>
+          <p>
+            Woda ze spłuczki wypełnia długą rurę na całym przekroju i ciągnie za sobą powietrze. Jeśli powietrze nie ma skąd dopłynąć, w rurze powstaje podciśnienie, które może wyciągnąć część wody z syfonu miski. Wody w misce jest wtedy mniej, niż powinno być, i do łazienki przedostaje się zapach z kanalizacji.
+          </p>
+          <p>
+            Zawór napowietrzający wpuszcza powietrze do rury, kiedy powstaje w niej podciśnienie, a w drugą stronę nic nie przepuszcza. Po jego zamontowaniu powietrze wchodzi do rury za wodą i syfon miski zostaje pełny. Do zaworu trzeba zostawić dostęp, więc nie zabudowuje się go na stałe płytkami.
+          </p>
+
+          <h2>Spadek decyduje o wysokości odpływu</h2>
+          <p>
+            Norma dopuszcza spadek 1%, ale rurę 110 mm układa się zwykle ze spadkiem 2%, czyli 2 cm na każdy metr. Na 3 metrach daje to 6 cm różnicy wysokości między początkiem a końcem rury. O tyle wyżej musi wypaść odpływ miski w nowym miejscu.
+          </p>
+          <p>
+            W bloku trójnik w pionie ma stałą wysokość, a rura leży na stropie. Niżej zejść się nie da. Zostaje podniesienie odpływu. Miska podwieszana na stelażu ma odpływ wyżej niż kompakt stojący na podłodze i przy krótkiej trasie to zwykle wystarcza. Przy długiej trasie robi się podest pod miską albo podnosi podłogę w części łazienki.
+          </p>
+          <p>
+            Rurę prowadzi się w zabudowie z płyt przy ścianie albo w warstwie podłogi. Ma 11 cm średnicy, więc zabudowa zabiera kilkanaście centymetrów głębokości łazienki.
+          </p>
+
+          <h2>Kolana na trasie rury</h2>
+          <p>
+            Woda zwalnia na każdym zakręcie. Dlatego trasę rury planuje się możliwie prosto. Zmianę kierunku o 90° lepiej złożyć z dwóch kolan 45° niż z jednego kolana 90°.
+          </p>
+
+          <h2>W bloku pion jest wspólny</h2>
+          <p>
+            Podejście od miski do pionu należy do mieszkania. Pion razem z trójnikiem, do którego wchodzi podejście, jest częścią wspólną budynku. Jeśli przeniesienie miski wymaga wymiany trójnika albo wpięcia się w pion w innym miejscu, zgłasza się to administracji przed rozpoczęciem prac. Podział opisałem w artykule o tym, <a href="/poradnik/kto-naprawia-instalacje-w-bloku">co w bloku naprawia lokator, a co administracja</a>.
+          </p>
+          <p>
+            W domu jednorodzinnym pionu wspólnego z sąsiadami nie ma. Nową trasę liczy się od miejsca, w którym rura kanalizacyjna wychodzi z budynku.
+          </p>
+
+          <h2>Gdy spadku nie da się uzyskać</h2>
+          <p>
+            Bywa, że miska ma stanąć tak daleko, że rura nie zmieści się ze spadkiem. Wtedy montuje się pomporozdrabniacz. Urządzenie stoi za miską, rozdrabnia to, co z niej spływa, i tłoczy ścieki rurą do pionu. Potrzebuje gniazdka i dostępu do serwisu. Zgłoszenie z takiej toalety opisałem w artykule <a href="/poradnik/pomporozdrabniacz-wc-nie-dziala">pomporozdrabniacz WC nie działa</a>.
+          </p>
+
+          <h2>Co zmierzyć przed remontem</h2>
+          <p>
+            Zmierz odległość od pionu do miejsca, w którym ma stanąć miska. Mierz po trasie rury, wzdłuż ścian, a nie w linii prostej. Policz zakręty. Zdecyduj, czy miska będzie stojąca, czy podwieszana. Te trzy informacje i zdjęcie pionu wystarczą, żeby wstępnie ocenić, czy wystarczy zwykła rura, czy potrzebny będzie zawór napowietrzający albo podest.
+          </p>
+          <p>
+            Miskę przenoszę razem z pozostałymi instalacjami, zanim wejdzie glazurnik. Zakres takich prac opisałem na stronie <a href="/hydraulik-remont-lazienki">hydraulik do remontu łazienki</a>.
+          </p>
+        </div>
+
+        <section class="article__faq" aria-label="Najczęstsze pytania">
+          <h2>Najczęściej zadawane pytania</h2>
+          {faq.map((item) => (
+            <details class="faq-item">
+              <summary>{item.q}</summary>
+              <div class="faq-item__a"><p>{item.a}</p></div>
+            </details>
+          ))}
+        </section>
+
+        <div class="article__cta">
+          <div>
+            <strong>Planujesz przenieść miskę WC? Zadzwoń: 511 323 123</strong>
+            <span>Hydraulik Warszawa i okolice — koszt podaję przed pracą.</span>
+          </div>
+          <a class="btn-new btn-new--primary" href="tel:+48511323123">📞 Zadzwoń teraz</a>
+        </div>
+      </article>
+    </div>
+  </div>
+
+  <style is:global>
+    .article__content .limity-wrap {
+      margin: 0 0 18px;
+      overflow-x: auto;
+      border: 1px solid var(--line, #e7ded5);
+      border-radius: var(--radius-md, 18px);
+      background: var(--card, rgba(255, 255, 255, 0.86));
+    }
+    .article__content .limity {
+      width: 100%;
+      min-width: 560px;
+      border-collapse: collapse;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+    .article__content .limity th,
+    .article__content .limity td {
+      padding: 12px 16px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line, #e7ded5);
+    }
+    .article__content .limity thead th {
+      color: var(--ink, #181b35);
+      background: var(--blue-soft, #eaf2ff);
+    }
+    .article__content .limity tbody th {
+      color: var(--ink, #181b35);
+      font-weight: 700;
+    }
+    .article__content .limity tbody tr:last-child th,
+    .article__content .limity tbody tr:last-child td {
+      border-bottom: 0;
+    }
+  </style>
+</PoradnikLayout>
