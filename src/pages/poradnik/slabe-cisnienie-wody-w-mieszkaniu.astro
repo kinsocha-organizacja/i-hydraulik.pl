@@ -1,0 +1,321 @@
+---
+import PoradnikLayout from "../../layouts/PoradnikLayout.astro";
+
+const title = "Słabe ciśnienie wody w mieszkaniu: przyczyny i co sprawdzić";
+const h1 = "Słabe ciśnienie wody w mieszkaniu: skąd się bierze i co sprawdzić?";
+const description =
+  "Słaby strumień z kranu: jak rozpoznać, czy winny jest perlator, zawór przy wodomierzu, stare rury, czy instalacja budynku. Wymagane ciśnienie według przepisów.";
+
+const faq = [
+  {
+    q: "Dlaczego słabo leci tylko ciepła woda, a zimna normalnie?",
+    a: "Przyczyna jest na drodze ciepłej wody. Gdy dotyczy to jednego kranu, sprawdź zaworek ciepłej wody pod umywalką i sitko po tej stronie baterii. Gdy dotyczy całego mieszkania, szukaj przy podgrzewaczu: w sitku na jego dopływie albo w kamieniu, który osiadł w środku. W bloku z ciepłą wodą z sieci sprawdź zawór przy wodomierzu ciepłej wody i zapytaj sąsiadów z pionu.",
+  },
+  {
+    q: "Jakie ciśnienie wody powinno być w mieszkaniu?",
+    a: "Przepisy techniczne dla budynków wymagają przed każdym punktem czerpalnym nie mniej niż 0,05 MPa (0,5 bara) i nie więcej niż 0,6 MPa (6 barów). Instalacje projektuje się tak, żeby przed baterią było co najmniej 0,1 MPa, czyli 1 bar. Przy samym minimum woda leci, ale strumień jest słaby.",
+  },
+  {
+    q: "Kto odpowiada za słabe ciśnienie wody na ostatnim piętrze bloku?",
+    a: "Zarządca budynku. Do niego należą piony i urządzenia podnoszące ciśnienie, czyli hydrofornia. Zanim to zgłosisz, zapytaj sąsiadów z tego samego pionu. Jeśli u nich woda leci normalnie, przyczyna jest w Twoim mieszkaniu.",
+  },
+  {
+    q: "Czy pompa w mieszkaniu poprawi ciśnienie wody w bloku?",
+    a: "Najczęściej nie. Pompa nie doda wody, której nie przepuszcza zarośnięty pion albo zabrudzone sitko, a zasysając wodę z pionu, może osłabić strumień u sąsiadów. Najpierw trzeba ustalić przyczynę. Montaż pompy w bloku uzgadnia się z administracją.",
+  },
+  {
+    q: "Czy można wyjąć sitko z kranu na stałe?",
+    a: "Lepiej nie. Perlator napowietrza strumień, a sitka na dopływie chronią głowicę baterii przed drobinami rdzy i kamienia. Zabrudzone sitko wystarczy wypłukać albo wymienić na nowe.",
+  },
+  {
+    q: "Kiedy ze słabym ciśnieniem wody dzwonić do hydraulika?",
+    a: "Gdy sąsiedzi mają normalny strumień, a u Ciebie słabo leci mimo czystych perlatorów i otwartych zaworów. Przyczyna jest wtedy w instalacji mieszkania albo w armaturze. Sprawdzam to i naprawiam w Warszawie i okolicach: 511 323 123.",
+  },
+];
+
+const articleLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: h1,
+  description,
+  author: { "@type": "Organization", name: "i Hydraulik" },
+  publisher: {
+    "@type": "Organization",
+    name: "i Hydraulik",
+    logo: { "@type": "ImageObject", url: "https://i-hydraulik.pl/favicon.svg" },
+  },
+  mainEntityOfPage: "https://i-hydraulik.pl/poradnik/slabe-cisnienie-wody-w-mieszkaniu",
+  datePublished: "2026-11-30T00:27:43+01:00",
+  dateModified: "2026-11-30T00:27:43+01:00",
+};
+
+const faqLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faq.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
+---
+
+<PoradnikLayout title={title} description={description}>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(articleLd)} />
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(faqLd)} />
+
+  <div class="article-wrap">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Ścieżka">
+        <a href="/">Start</a> <span>/</span>
+        <a href="/poradnik">Poradnik</a> <span>/</span>
+        <span>Słabe ciśnienie wody w mieszkaniu</span>
+      </nav>
+
+      <article class="article">
+        <span class="article__tag">Instalacja wodna</span>
+        <h1>{h1}</h1>
+        <p class="article__lead">
+          Słaby strumień z kranu ma kilka typowych przyczyn. Żeby zawęzić poszukiwania, wystarczy ustalić dwie rzeczy: czy kłopot dotyczy jednego kranu, czy całego mieszkania, oraz czy słabo leci zimna woda, ciepła, czy obie. Od odpowiedzi zależy, czy przyczyny szukać w baterii, przy wodomierzu, czy w instalacji budynku.
+        </p>
+
+        <div class="article__content">
+          <p>
+            Mówi się „słabe ciśnienie”, ale w kranie widać strumień, a nie ciśnienie. To dwie różne rzeczy. Ciśnienie w rurze może być prawidłowe, a z kranu i tak leci mało, bo po drodze woda przeciska się przez zabrudzone sitko, przymknięty zawór albo zarośniętą rurę. Dlatego manometr przy wodomierzu potrafi pokazać dobry wynik w mieszkaniu, w którym prysznic ledwo leci.
+          </p>
+
+          <h2>Od kiedy leci słabo i jak jest u sąsiadów</h2>
+          <p>
+            Gdy ktoś dzwoni ze słabym ciśnieniem, pytam też, od kiedy tak jest: z dnia na dzień czy coraz gorzej od miesięcy. Przy nagłej zmianie ważne jest to, co działo się tuż przed nią. Najczęściej była to przerwa w dostawie wody, remont albo wymiana wodomierza.
+          </p>
+          <p>
+            W bloku dochodzi jeszcze jedno pytanie: jak leci u sąsiadów z tego samego pionu, piętro niżej i piętro wyżej. Odpowiedzi wskazują miejsce, od którego zaczyna się szukanie.
+          </p>
+          <div class="limity-wrap">
+            <table class="limity">
+              <thead>
+                <tr>
+                  <th scope="col">Objaw</th>
+                  <th scope="col">Gdzie szukać przyczyny</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Jeden kran, zimna i ciepła</th>
+                  <td>Perlator, wężyki i zaworki kątowe, głowica baterii</td>
+                </tr>
+                <tr>
+                  <th scope="row">Jeden kran, tylko ciepła albo tylko zimna</th>
+                  <td>Zaworek kątowy, wężyk i sitko po jednej stronie baterii</td>
+                </tr>
+                <tr>
+                  <th scope="row">Całe mieszkanie, tylko ciepła</th>
+                  <td>Podgrzewacz wody albo zawór przy wodomierzu ciepłej wody</td>
+                </tr>
+                <tr>
+                  <th scope="row">Całe mieszkanie, sąsiedzi mają dobrze</th>
+                  <td>Zawór, filtr, zawór antyskażeniowy albo reduktor przy wodomierzu</td>
+                </tr>
+                <tr>
+                  <th scope="row">Strumień słabnie, gdy ktoś odkręci drugi kran</th>
+                  <td>Zarośnięte rury stalowe, zwężony zgrzew, mała średnica rur</td>
+                </tr>
+                <tr>
+                  <th scope="row">Całe mieszkanie i sąsiedzi z pionu</th>
+                  <td>Pion, hydrofornia budynku albo sieć w ulicy</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2>Słabo leci z jednego kranu</h2>
+          <p>
+            Na końcu wylewki jest perlator, czyli sitko, które napowietrza strumień. Zbiera kamień i drobiny rdzy z rur. Odkręć go i puść wodę bez niego. Jeśli strumień jest mocny, perlator wystarczy wypłukać albo wymienić na nowy. Przy prysznicu tak samo sprawdza się słuchawkę: kamień zarasta jej dysze, a w nakrętce węża bywa małe sitko.
+          </p>
+          <p>
+            Bez perlatora nadal leci słabo? Przyczyna jest przed wylewką. Pod umywalką i zlewem są zaworki kątowe, a od nich do baterii idą wężyki. Zaworek mógł zostać przymknięty albo zarósł kamieniem. Wężyk mógł się zagiąć przy montażu szafki. W samej baterii drobiny z rur potrafią utknąć w głowicy.
+          </p>
+          <p>
+            Baterię od reszty instalacji odróżnia prosta próba. Zakręć zaworek kątowy, odkręć wężyk od baterii, skieruj go do wiaderka i powoli odkręć zaworek. Mocny strumień z wężyka wskazuje na baterię. Słaby oznacza, że przyczyna jest w zaworku, w wężyku albo w rurze w ścianie.
+          </p>
+          <p>
+            Sitek nie wyrzuca się na stałe. Chronią głowicę baterii przed drobinami, które rysują jej ceramiczne płytki.
+          </p>
+
+          <h2>Słabo leci tylko ciepła woda</h2>
+          <p>
+            Zimna leci normalnie, a ciepła słabo, więc przyczyna jest na drodze ciepłej wody. W jednym kranie będzie to zaworek kątowy ciepłej wody, wężyk albo sitko po tej stronie baterii.
+          </p>
+          <p>
+            W całym mieszkaniu wszystko zależy od tego, skąd bierze się ciepła woda. Piecyk gazowy i elektryczny podgrzewacz przepływowy mają na dopływie zimnej wody sitko, a w środku wąskie kanały, które z czasem zarastają kamieniem. Takie urządzenie włącza grzanie dopiero przy określonym przepływie. Przykładowy podgrzewacz elektryczny potrzebuje według instrukcji 2,5 litra na minutę. Przy słabszym strumieniu nie włączy się wcale i z kranu poleci zimna woda. Część gazową piecyka czyści serwisant z uprawnieniami gazowymi.
+          </p>
+          <p>
+            W zasobniku, czyli bojlerze, kamień osiada na wyjściu ciepłej wody i stopniowo je zwęża. Objaw narasta miesiącami, we wszystkich kranach jednocześnie.
+          </p>
+          <p>
+            W bloku z ciepłą wodą z sieci sprawdź zawór przy wodomierzu ciepłej wody. Jeśli jest otwarty do końca, a sąsiedzi z pionu też mają słaby strumień ciepłej wody, sprawę zgłasza się administracji.
+          </p>
+          <p>
+            Osobny przypadek to bateria termostatyczna. Ma sitka i zawory zwrotne na obu dopływach, a jej wkład zarasta kamieniem. Sama stawia też wodzie większy opór niż zwykła bateria. Producent jednej z takich baterii podaje w instrukcji, że potrzebuje ona co najmniej 0,5 bara ciśnienia podczas przepływu, a przy dodatkowych oporach 1 bara.
+          </p>
+
+          <h2>Słabo leci w całym mieszkaniu, a sąsiedzi mają dobrze</h2>
+          <p>
+            Wtedy przyczyna jest zwykle przy wodomierzu. Zacznij od zaworu odcinającego. Po wymianie wodomierza albo po naprawie zdarza się, że ktoś nie otworzył go do końca. Dźwignia zaworu kulowego ma stać wzdłuż rury. Gdzie szukać zaworów, opisałem w poradniku <a href="/poradnik/jak-zakrecic-wode-w-mieszkaniu">jak zakręcić wodę w mieszkaniu</a>.
+          </p>
+          <p>
+            Wodomierz ma na wlocie własne sitko. Jest zaplombowany, więc samemu się go nie rozkręca. Podejrzenie zabrudzonego sitka zgłasza się temu, kto zakładał plombę: w bloku administracji, w domu z własnym przyłączem dostawcy wody.
+          </p>
+          <p>
+            Za wodomierzem bywają jeszcze trzy elementy. Pierwszy to filtr z wymiennym wkładem. Zużyty wkład przepuszcza coraz mniej wody, więc wymienia się go w terminie podanym przez producenta. Co zbiera się w takim wkładzie, pokazałem w artykule o <a href="/poradnik/rdza-w-wannie-wymiana-wkladu-filtra-wody">wymianie wkładu w filtrze wody</a>. Drugi to zawór antyskażeniowy, który z czasem zarasta kamieniem. Trzeci to reduktor ciśnienia. Ma własne sitko i nastawę, a jego wkład się zużywa. Przy zabrudzonym sitku podkręcenie nastawy nic nie zmieni.
+          </p>
+
+          <h2>Strumień słabnie, gdy ktoś odkręci drugi kran</h2>
+          <p>
+            Jeden kran leci znośnie, ale wystarczy włączyć pralkę albo odkręcić wodę w kuchni i prysznic słabnie. To znak, że gdzieś po drodze rura ma za mały prześwit. Wody starcza dla jednego kranu, dla dwóch już nie.
+          </p>
+          <p>
+            W starszych budynkach przyczyną są najczęściej rury stalowe, o których mówi się, że są ocynkowane. Od środka zarastają rdzą i kamieniem. Dzieje się to latami, więc domownicy przyzwyczajają się do coraz słabszego strumienia. Takiej rury się nie czyści, tylko wymienia na nową, najczęściej z tworzywa. W mieszkaniu wymieniam odcinki za wodomierzem. Pion należy do budynku i jego wymianę zleca administracja, o czym piszę w artykule o tym, <a href="/poradnik/kto-naprawia-instalacje-w-bloku">co w bloku naprawia lokator, a co administracja</a>.
+          </p>
+          <p>
+            Jeśli strumień osłabł zaraz po remoncie, trzeba sprawdzić dwie rzeczy. Pierwsza to zgrzewy rur z polipropylenu. Przegrzana rura zalewa się w środku i woda przeciska się przez wąski otwór. Jak wygląda prawidłowe połączenie, pokazałem w artykule o <a href="/poradnik/jak-zgrzewac-rury-z-polipropylenu-ppr">zgrzewaniu rur PP-R</a>. Druga to wióry i resztki z montażu. Jeśli nowej instalacji nikt nie przepłukał, lądują one na sitkach baterii.
+          </p>
+          <p>
+            Bywa też, że w nowym mieszkaniu rury rozprowadzone do kranów mają małą średnicę. Przy jednym otwartym kranie tego nie widać. Przy dwóch strumień wyraźnie spada.
+          </p>
+
+          <h2>Po pracach wodociągów albo po przerwie w dostawie wody</h2>
+          <p>
+            Przy naprawie sieci rura w ulicy zostaje opróżniona, a potem napełniona od nowa. Woda porywa wtedy rdzę, piasek i kamień, które przez lata osiadły na ściankach. Osad płynie do mieszkań i zatrzymuje się na pierwszym sitku albo w pierwszym zaworze z małym prześwitem.
+          </p>
+          <p>
+            Po przerwie w dostawie zdejmij perlator z jednego kranu i puść zimną wodę, aż poleci czysta. Potem wypłucz perlatory w pozostałych kranach. Jeśli słaby strumień został w całym mieszkaniu, przyczyna jest przy wodomierzu. Taki przypadek opisałem w artykule o <a href="/poradnik/slabe-cisnienie-wody-zatkany-zawor-antyskazeniowy">zaworze antyskażeniowym zapchanym kamieniem</a>.
+          </p>
+
+          <h2>Wysokie piętro, hydrofornia i stare piony</h2>
+          <p>
+            Każde 10 metrów wysokości zabiera wodzie około 1 bara ciśnienia. Im wyższe piętro, tym mniej zostaje z tego, co jest w rurze na poziomie ulicy. Dlatego wyższe budynki mają hydrofornię, czyli zestaw pomp, który podnosi ciśnienie dla całego budynku. Przepisy wymagają takich urządzeń tam, gdzie ciśnienie z sieci nie wystarcza. Hydrofornią zajmuje się zarządca budynku, nie wodociągi.
+          </p>
+          <p>
+            Gdy na najwyższych piętrach leci słabo u wszystkich, zwłaszcza rano i wieczorem, zgłasza się to administracji. Przyczyną może być nastawa albo awaria hydroforni. W starych kamienicach i blokach dochodzą do tego zarośnięte stalowe piony.
+          </p>
+          <p>
+            Pompa zamontowana w jednym mieszkaniu tego nie naprawi. Nie doda wody, której zarośnięty pion nie przepuszcza.
+          </p>
+
+          <h2>Jakie ciśnienie wody powinno być w mieszkaniu</h2>
+          <p>
+            Przepisy techniczne dla budynków podają dwie granice. Przed każdym punktem czerpalnym, czyli przed kranem, spłuczką i pralką, ciśnienie ma wynosić nie mniej niż 0,05 MPa i nie więcej niż 0,6 MPa. To 0,5 bara i 6 barów. Tak stanowi § 114 rozporządzenia w sprawie warunków technicznych, jakim powinny odpowiadać budynki.
+          </p>
+          <p>
+            Dolna granica to minimum, przy którym woda w ogóle leci. Do obliczeń instalacji norma PN-92/B-01706 przyjmuje przed baterią umywalkową i natryskową, pralką oraz zmywarką 0,1 MPa, czyli 1 bar.
+          </p>
+          <p>
+            W Warszawie regulamin dostarczania wody zobowiązuje wodociągi do utrzymania co najmniej 0,25 MPa. Tę wartość mierzy się na najbliższym hydrancie w ulicy, a nie w mieszkaniu. Od hydrantu do kranu na wysokim piętrze część ciśnienia zabierają wysokość, wodomierz, filtry i rury.
+          </p>
+          <div class="limity-wrap">
+            <table class="limity">
+              <thead>
+                <tr>
+                  <th scope="col">Miejsce pomiaru</th>
+                  <th scope="col">Wymagane ciśnienie</th>
+                  <th scope="col">Podstawa</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Przed każdym punktem czerpalnym w budynku</th>
+                  <td>od 0,05 do 0,6 MPa (0,5–6 barów)</td>
+                  <td>§ 114 warunków technicznych dla budynków</td>
+                </tr>
+                <tr>
+                  <th scope="row">Przed baterią, pralką i zmywarką</th>
+                  <td>0,1 MPa (1 bar)</td>
+                  <td>PN-92/B-01706, wartość do obliczeń instalacji</td>
+                </tr>
+                <tr>
+                  <th scope="row">Najbliższy hydrant sieci w Warszawie</th>
+                  <td>nie mniej niż 0,25 MPa (2,5 bara)</td>
+                  <td>regulamin dostarczania wody, uchwała nr XV/375/2019</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Za wysokie ciśnienie też szkodzi armaturze. Powyżej 6 barów trzeba je obniżyć reduktorem, a producenci baterii zalecają go już powyżej 5 barów, bo armatura pracuje wtedy głośniej.
+          </p>
+
+          <h2>Jak zmierzyć ciśnienie i strumień</h2>
+          <p>
+            Ciśnienie mierzy manometr z gwintem 3/4 cala. Nakręca się go na zawór, do którego podłączona jest pralka. Pierwszy odczyt robi się przy zamkniętych kranach. Drugi przy odkręconym kranie w łazience. Jeśli przy otwartym kranie wskazanie mocno spada, przeszkoda jest przed miejscem pomiaru: przy wodomierzu, w pionie albo w sieci. Jeśli prawie się nie zmienia, a z kranu nadal leci słabo, przyczyny trzeba szukać bliżej tego kranu.
+          </p>
+          <p>
+            Strumień mierzy wiaderko i stoper. Policz, w ile sekund napełnia się wiaderko o znanej pojemności, osobno dla zimnej i dla ciepłej wody, w kuchni i w łazience. Zapisz wyniki. Przydadzą się w rozmowie z administracją i z hydraulikiem, a po naprawie pokażą, co się zmieniło.
+          </p>
+
+          <h2>Administracja, wodociągi czy hydraulik</h2>
+          <p>
+            Słaby strumień w całej okolicy albo brak wody zgłasza się wodociągom. W Warszawie to numer 994. Słaby strumień u kilku sąsiadów z jednego pionu albo na najwyższych piętrach zgłasza się administracji, bo piony i hydrofornia należą do budynku.
+          </p>
+          <p>
+            Do mnie należy to, co jest w mieszkaniu za wodomierzem: zawory, filtr, reduktor, rury, wężyki i baterie. Przy zgłoszeniu powiedz, czy słabo leci z jednego kranu, czy ze wszystkich, czy dotyczy to zimnej, czy ciepłej wody, i od kiedy. Zdjęcie zestawu przy wodomierzu pozwoli mi zabrać właściwe części.
+          </p>
+        </div>
+
+        <section class="article__faq" aria-label="Najczęstsze pytania">
+          <h2>Najczęściej zadawane pytania</h2>
+          {faq.map((item) => (
+            <details class="faq-item">
+              <summary>{item.q}</summary>
+              <div class="faq-item__a"><p>{item.a}</p></div>
+            </details>
+          ))}
+        </section>
+
+        <div class="article__cta">
+          <div>
+            <strong>Słaby strumień mimo czystych sitek? Zadzwoń: 511 323 123</strong>
+            <span>Hydraulik Warszawa i okolice — koszt podaję przed pracą.</span>
+          </div>
+          <a class="btn-new btn-new--primary" href="tel:+48511323123">📞 Zadzwoń teraz</a>
+        </div>
+      </article>
+    </div>
+  </div>
+
+  <style is:global>
+    .article__content .limity-wrap {
+      margin: 0 0 18px;
+      overflow-x: auto;
+      border: 1px solid var(--line, #e7ded5);
+      border-radius: var(--radius-md, 18px);
+      background: var(--card, rgba(255, 255, 255, 0.86));
+    }
+    .article__content .limity {
+      width: 100%;
+      min-width: 560px;
+      border-collapse: collapse;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+    .article__content .limity th,
+    .article__content .limity td {
+      padding: 12px 16px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line, #e7ded5);
+    }
+    .article__content .limity thead th {
+      color: var(--ink, #181b35);
+      background: var(--blue-soft, #eaf2ff);
+    }
+    .article__content .limity tbody th {
+      color: var(--ink, #181b35);
+      font-weight: 700;
+    }
+    .article__content .limity tbody tr:last-child th,
+    .article__content .limity tbody tr:last-child td {
+      border-bottom: 0;
+    }
+  </style>
+</PoradnikLayout>
