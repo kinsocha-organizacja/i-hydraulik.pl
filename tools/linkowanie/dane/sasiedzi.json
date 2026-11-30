@@ -16,8 +16,8 @@
   ],
   "Mokotów": [
     "hydraulikochota",
-    "hydraulikursynow",
-    "hydraulikpragapoludnie"
+    "hydrauliksrodmiescie",
+    "hydraulikursynow"
   ],
   "Rembertów": [
     "hydraulikwawer",
@@ -32,7 +32,7 @@
   "Ursynów": [
     "hydraulikmokotow",
     "hydraulikochota",
-    "hydraulikwawer"
+    "hydrauliksrodmiescie"
   ],
   "Wawer": [
     "hydraulikrembertow",
@@ -42,7 +42,7 @@
   "Wola": [
     "hydraulikochota",
     "hydraulikbemowo",
-    "hydraulikzoliborz"
+    "hydrauliksrodmiescie"
   ],
   "Żoliborz": [
     "hydraulikpragapolnoc",
@@ -51,8 +51,8 @@
   ],
   "Ochota": [
     "hydraulikwola",
-    "hydraulikmokotow",
-    "hydraulikpragapolnoc"
+    "hydrauliksrodmiescie",
+    "hydraulikmokotow"
   ],
   "Bródno": [
     "hydrauliktargowek",
@@ -60,14 +60,14 @@
     "hydraulikzoliborz"
   ],
   "Praga Północ": [
+    "hydrauliksrodmiescie",
     "hydrauliktargowek",
-    "hydraulikzoliborz",
-    "hydraulikpragapoludnie"
+    "hydraulikzoliborz"
   ],
   "Praga Południe": [
     "hydraulikpragapolnoc",
-    "hydrauliktargowek",
-    "hydraulikrembertow"
+    "hydrauliksrodmiescie",
+    "hydrauliktargowek"
   ],
   "Wesoła": [
     "hydraulikrembertow",
@@ -82,12 +82,17 @@
   "Marki": [],
   "Saska Kępa": [
     "hydraulikpragapoludnie",
-    "hydraulikpragapolnoc",
-    "hydraulikmokotow"
+    "hydrauliksrodmiescie",
+    "hydraulikpragapolnoc"
   ],
   "Bemowo": [
     "hydraulikwola",
     "hydraulikbielany",
     "hydraulikzoliborz"
+  ],
+  "Śródmieście": [
+    "hydraulikpragapolnoc",
+    "hydraulikochota",
+    "hydraulikwola"
   ]
 }

@@ -93,5 +93,10 @@
     "lat": 52.254,
     "lon": 20.911,
     "typ": "dzielnica"
+  },
+  "Śródmieście": {
+    "lat": 52.232,
+    "lon": 21.012,
+    "typ": "dzielnica"
   }
 }
