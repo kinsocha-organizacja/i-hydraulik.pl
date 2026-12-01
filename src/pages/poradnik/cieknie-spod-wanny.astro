@@ -1,0 +1,269 @@
+---
+import PoradnikLayout from "../../layouts/PoradnikLayout.astro";
+
+const title = "Cieknie spod wanny: skąd woda i jak to sprawdzić samemu";
+const h1 = "Cieknie spod wanny: skąd bierze się woda i jak to sprawdzić?";
+const description =
+  "Woda pod wanną: jak czterema próbami ustalić, czy cieknie syfon, przelew, silikon przy ścianie, czy bateria. Co zrobić od razu i kto naprawia wyciek w bloku.";
+
+const faq = [
+  {
+    q: "Skąd bierze się woda pod wanną?",
+    a: "Najczęściej z jednego z czterech miejsc: z syfonu i jego połączenia z rurą odpływową, z przelewu, ze styku wanny ze ścianą albo z podłączeń baterii. Miejsce wskazuje to, kiedy robi się mokro: przy spuszczaniu wody, podczas prysznica, czy przez całą dobę.",
+  },
+  {
+    q: "Jak sprawdzić, czy cieknie syfon pod wanną?",
+    a: "Otwórz rewizję w obudowie, wytrzyj podłogę pod wanną i rozłóż na niej ręczniki papierowe. Wlej do wanny kilka centymetrów wody i wyjmij korek. Jeśli krople pojawiają się wtedy, gdy woda płynie przez odpływ, nieszczelny jest syfon albo jego połączenie z rurą w ścianie.",
+  },
+  {
+    q: "Czy przez silikon przy wannie woda może zalać sąsiada?",
+    a: "Tak. Gdy silikon odkleił się od brzegu wanny, woda z prysznica wchodzi w szczelinę i spływa po ścianie za wannę. Przy codziennych kąpielach zbiera się jej tyle, że na suficie piętro niżej pojawia się plama.",
+  },
+  {
+    q: "Wanna nie ma rewizji. Czy trzeba skuwać płytki?",
+    a: "Całej obudowy zwykle nie. Często wystarczy wyjąć jedną płytkę po stronie odpływu i osadzić ją potem na magnesach, a czasem da się wejść od strony szafki. Miejsce dojścia ustalam z właścicielem przed pracą, po zdjęciach łazienki.",
+  },
+  {
+    q: "Kto naprawia wyciek spod wanny w bloku?",
+    a: "Właściciel mieszkania, bo wanna, syfon, silikon, bateria i rury za wodomierzem należą do lokalu. W mieszkaniu wynajmowanym drobne naprawy urządzeń sanitarnych wykonuje najemca. Administracja odpowiada za piony.",
+  },
+  {
+    q: "Kiedy z wodą pod wanną dzwonić do hydraulika?",
+    a: "Gdy po dokręceniu nakrętek syfonu nadal kapie, gdy woda cieknie przy zakręconych kranach albo gdy pod wannę nie ma dojścia. Naprawiam to w Warszawie i okolicach: 511 323 123.",
+  },
+];
+
+const articleLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: h1,
+  description,
+  author: { "@type": "Organization", name: "i Hydraulik" },
+  publisher: {
+    "@type": "Organization",
+    name: "i Hydraulik",
+    logo: { "@type": "ImageObject", url: "https://i-hydraulik.pl/favicon.svg" },
+  },
+  mainEntityOfPage: "https://i-hydraulik.pl/poradnik/cieknie-spod-wanny",
+  datePublished: "2026-12-01T22:38:27+01:00",
+  dateModified: "2026-12-01T22:38:27+01:00",
+};
+
+const faqLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faq.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
+---
+
+<PoradnikLayout title={title} description={description}>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(articleLd)} />
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(faqLd)} />
+
+  <div class="article-wrap">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Ścieżka">
+        <a href="/">Start</a> <span>/</span>
+        <a href="/poradnik">Poradnik</a> <span>/</span>
+        <span>Cieknie spod wanny</span>
+      </nav>
+
+      <article class="article">
+        <span class="article__tag">Awarie</span>
+        <h1>{h1}</h1>
+        <p class="article__lead">
+          Woda pod wanną ma kilka możliwych źródeł: odpływ z syfonem i przelewem, styk wanny ze ścianą, baterię albo rury z wodą. Żeby je rozróżnić, trzeba ustalić, kiedy robi się mokro: przy spuszczaniu wody, podczas prysznica, czy także wtedy, gdy nikt z łazienki nie korzysta.
+        </p>
+
+        <div class="article__content">
+          <p>
+            Wyciek spod wanny długo zostaje niezauważony, bo obudowa zasłania wszystko, co jest pod spodem. Pierwszym sygnałem bywa mokra fuga przy podłodze, zapach wilgoci albo telefon od sąsiada z dołu, że ma plamę na suficie. Zanim ktokolwiek zacznie skuwać płytki, sporo da się ustalić kilkoma prostymi próbami.
+          </p>
+
+          <h2>Zacznij od zajrzenia pod wannę</h2>
+          <p>
+            W obudowie wanny powinna być rewizja, czyli otwór zamknięty płytką na magnesach, drzwiczkami albo zdejmowanym panelem. Zwykle jest po stronie odpływu. Otwórz ją i poświeć latarką. Zobaczysz syfon, rurę przelewu i rurę odpływową idącą do ściany, a przy baterii stojącej na brzegu wanny także jej podłączenia.
+          </p>
+          <p>
+            Wytrzyj podłogę pod wanną do sucha i rozłóż na niej ręczniki papierowe. Na suchym papierze od razu widać, w którym miejscu spadła pierwsza kropla.
+          </p>
+
+          <h2>Kiedy robi się mokro</h2>
+          <p>
+            Przy zgłoszeniu pytam najpierw o to, po czym pojawia się woda. Odpowiedź wskazuje miejsce, które trzeba sprawdzić jako pierwsze.
+          </p>
+          <div class="limity-wrap">
+            <table class="limity">
+              <thead>
+                <tr>
+                  <th scope="col">Kiedy pojawia się woda</th>
+                  <th scope="col">Gdzie szukać przyczyny</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Woda stoi w wannie przy zamkniętym korku</th>
+                  <td>Uszczelka między odpływem a dnem wanny</td>
+                </tr>
+                <tr>
+                  <th scope="row">Przy spuszczaniu wody z wanny</th>
+                  <td>Syfon i jego połączenie z rurą odpływową</td>
+                </tr>
+                <tr>
+                  <th scope="row">Gdy woda sięga przelewu</th>
+                  <td>Uszczelka przelewu i rura łącząca przelew z syfonem</td>
+                </tr>
+                <tr>
+                  <th scope="row">Tylko podczas prysznica</th>
+                  <td>Silikon na styku wanny ze ścianą, fuga nad wanną, okolice baterii</td>
+                </tr>
+                <tr>
+                  <th scope="row">Przez całą dobę, także w nocy</th>
+                  <td>Podłączenia baterii albo rura z wodą</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2>Cztery próby, każda sprawdza jedno miejsce</h2>
+          <p>
+            Próby robi się po kolei i po każdej zagląda pod wannę. Mokry papier wymienia się na suchy przed następną.
+          </p>
+          <p>
+            Pierwsza: zamknij korek i wlej do wanny kilka centymetrów wody. Poczekaj kwadrans. Jeśli pod wanną pojawiła się woda, przepuszcza uszczelka pod sitkiem odpływu, czyli w miejscu, gdzie odpływ jest skręcony z dnem wanny.
+          </p>
+          <p>
+            Druga: wyjmij korek. Woda płynie teraz przez syfon do rury odpływowej. Krople w tej chwili oznaczają nieszczelny syfon albo jego połączenie z rurą w ścianie.
+          </p>
+          <p>
+            Trzecia: skieruj strumień ze słuchawki prosto w otwór przelewu. Wanny nie trzeba do tego napełniać. Woda spływa rurą przelewu do syfonu, więc krople pod wanną wskazują na uszczelkę przelewu albo na tę rurę.
+          </p>
+          <p>
+            Czwarta: jeśli trzy pierwsze próby wyszły na sucho, polej słuchawką styk wanny ze ścianą, odcinek po odcinku, a na końcu ścianę przy baterii. Gdy dopiero teraz robi się mokro, woda przechodzi przez silikon, przez fugę nad wanną albo przy baterii.
+          </p>
+          <p>
+            Zostaje woda, która kapie bez żadnej próby. Zamknij wszystkie krany, wyłącz pralkę i zmywarkę, a potem spójrz na wodomierz. Jeśli się kręci, woda ucieka z instalacji wodnej.
+          </p>
+
+          <h2>Syfon, odpływ i przelew</h2>
+          <p>
+            Syfon wannowy składa się z kilku części skręconych nakrętkami, a każde połączenie ma uszczelkę. Uszczelki z wiekiem twardnieją i przestają przylegać. Nakrętki luzują się, kiedy ktoś poruszy syfon, na przykład przy czyszczeniu odpływu albo przy wsuwaniu czegoś pod wannę przez rewizję.
+          </p>
+          <p>
+            Poluzowaną nakrętkę wystarczy dokręcić ręką. Stwardniałą uszczelkę wymienia się na nową. Jeśli syfon jest popękany albo przecieka na kilku połączeniach, wymieniam go w całości. Jak wygląda <a href="/wymiana-syfonu">wymiana syfonu</a> przy wannie zabudowanej płytkami, pokazałem na przykładzie <a href="/poradnik/wymiana-syfonu-wannowego-bez-skuwania-plytek">syfonu wannowego wymienionego przez otwór rewizyjny</a>.
+          </p>
+          <p>
+            Osobne miejsce to połączenie syfonu z rurą odpływową w ścianie. Rura syfonu wchodzi tam w kielich z uszczelką. Jeśli wysunie się z kielicha, przy każdym spuszczaniu część wody wypływa obok rury.
+          </p>
+
+          <h2>Silikon na styku wanny ze ścianą</h2>
+          <p>
+            Podczas prysznica woda spływa po płytkach na brzeg wanny. Jeśli silikon w tym miejscu pękł albo odkleił się od wanny, woda wchodzi w szczelinę i spływa po ścianie za wannę. Pęknięta fuga tuż nad wanną działa tak samo.
+          </p>
+          <p>
+            Wanna akrylowa lekko ugina się pod ciężarem wody i człowieka. Szczelina przy ścianie zmienia wtedy szerokość, a silikon z czasem odkleja się od brzegu.
+          </p>
+          <p>
+            Nowego silikonu nie kładzie się na stary. Stary trzeba usunąć w całości, szczelinę oczyścić i wysuszyć, a dopiero potem położyć silikon sanitarny. Wiąże około doby i przez ten czas z wanny się nie korzysta.
+          </p>
+
+          <h2>Bateria i rury z wodą</h2>
+          <p>
+            Bateria ścienna jest wkręcona w dwa mimośrody wychodzące ze ściany. Zasłaniają je rozety. Jeśli szczelina wokół mimośrodu nie jest uszczelniona, woda z prysznica wchodzi tamtędy w ścianę, a wilgoć wychodzi pod wanną albo po drugiej stronie muru. Taki przypadek opisałem w artykule o <a href="/poradnik/mokra-sciana-sasiada-przeciek-przy-baterii">mokrej ścianie u sąsiada i przecieku przy baterii</a>.
+          </p>
+          <p>
+            Bateria stojąca na brzegu wanny ma podłączenia pod wanną: kolana albo wężyki. Kapie zwykle na ich połączeniach. Przy takiej baterii liczy się dojście od spodu, o czym piszę przy okazji <a href="/poradnik/naprawa-baterii-nawannowej">naprawy baterii nawannowej</a>.
+          </p>
+          <p>
+            Wyciek z instalacji wodnej nie zależy od tego, czy ktoś się kąpie. Kapie przez całą dobę, więc wody zbiera się dużo. Do czasu naprawy zamknij zawór przy wodomierzu. Gdzie go szukać, opisałem w poradniku <a href="/poradnik/jak-zakrecic-wode-w-mieszkaniu">jak zakręcić wodę w mieszkaniu</a>.
+          </p>
+
+          <h2>Wanna bez rewizji</h2>
+          <p>
+            Zdarza się, że wannę obmurowano i wyłożono płytkami bez żadnego otworu. Wtedy nie ma jak zajrzeć do syfonu, a każda naprawa zaczyna się od zrobienia dojścia.
+          </p>
+          <p>
+            Dojście nie musi oznaczać skuwania całej obudowy. Czasem wystarczy wyjąć jedną płytkę po stronie odpływu i osadzić ją z powrotem na magnesach. Czasem da się wejść od strony szafki albo z sąsiedniego pomieszczenia. Miejsce ustalam z właścicielem przed pracą, na podstawie zdjęć łazienki.
+          </p>
+          <p>
+            Próby ze słuchawką i z wodomierzem da się zrobić także bez rewizji. Wynik widać wtedy później: na wilgotnej fudze przy podłodze albo na suficie u sąsiada.
+          </p>
+
+          <h2>Co zrobić od razu</h2>
+          <p>
+            Jeśli woda pojawia się przy kąpieli, do czasu naprawy nie korzystaj z wanny. Jeśli kapie stale, zamknij zawór przy wodomierzu. Zbierz wodę spod wanny i zostaw rewizję otwartą, żeby podłoga wyschła. W bloku uprzedź sąsiada z dołu i zrób zdjęcia. Przydadzą się przy zgłoszeniu szkody i w rozmowie z hydraulikiem.
+          </p>
+
+          <h2>Kto naprawia wyciek spod wanny w bloku</h2>
+          <p>
+            Wanna, syfon, silikon, bateria i rury od wodomierza do kranów należą do mieszkania. Naprawia je właściciel, a w mieszkaniu wynajmowanym drobne naprawy urządzeń sanitarnych wykonuje najemca. Administracja odpowiada za piony. Dokładny podział opisałem w poradniku o tym, <a href="/poradnik/kto-naprawia-instalacje-w-bloku">kto naprawia instalację w bloku</a>.
+          </p>
+          <p>
+            Szkodę u zalanego sąsiada zgłasza się ubezpieczycielowi. Sąsiad może skorzystać z polisy własnego mieszkania albo z ubezpieczenia OC właściciela lokalu, z którego ciekło.
+          </p>
+          <p>
+            Ja przyjeżdżam do tego, co jest w mieszkaniu: uszczelniam i wymieniam syfony wannowe, naprawiam podłączenia baterii, kładę nowy silikon. Przy zgłoszeniu powiedz, kiedy pojawia się woda i czy wanna ma rewizję. Zdjęcie wanny z obudową i tego, co widać pod spodem, pozwoli mi zabrać właściwe części.
+          </p>
+        </div>
+
+        <section class="article__faq" aria-label="Najczęstsze pytania">
+          <h2>Najczęściej zadawane pytania</h2>
+          {faq.map((item) => (
+            <details class="faq-item">
+              <summary>{item.q}</summary>
+              <div class="faq-item__a"><p>{item.a}</p></div>
+            </details>
+          ))}
+        </section>
+
+        <div class="article__cta">
+          <div>
+            <strong>Mokro pod wanną? Zadzwoń: 511 323 123</strong>
+            <span>Hydraulik Warszawa i okolice — koszt podaję przed pracą.</span>
+          </div>
+          <a class="btn-new btn-new--primary" href="tel:+48511323123">📞 Zadzwoń teraz</a>
+        </div>
+      </article>
+    </div>
+  </div>
+
+  <style is:global>
+    .article__content .limity-wrap {
+      margin: 0 0 18px;
+      overflow-x: auto;
+      border: 1px solid var(--line, #e7ded5);
+      border-radius: var(--radius-md, 18px);
+      background: var(--card, rgba(255, 255, 255, 0.86));
+    }
+    .article__content .limity {
+      width: 100%;
+      min-width: 560px;
+      border-collapse: collapse;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+    .article__content .limity th,
+    .article__content .limity td {
+      padding: 12px 16px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line, #e7ded5);
+    }
+    .article__content .limity thead th {
+      color: var(--ink, #181b35);
+      background: var(--blue-soft, #eaf2ff);
+    }
+    .article__content .limity tbody th {
+      color: var(--ink, #181b35);
+      font-weight: 700;
+    }
+    .article__content .limity tbody tr:last-child th,
+    .article__content .limity tbody tr:last-child td {
+      border-bottom: 0;
+    }
+  </style>
+</PoradnikLayout>
