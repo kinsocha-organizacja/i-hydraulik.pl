@@ -98,5 +98,20 @@
     "lat": 52.232,
     "lon": 21.012,
     "typ": "dzielnica"
+  },
+  "Ursus": {
+    "lat": 52.195,
+    "lon": 20.885,
+    "typ": "dzielnica"
+  },
+  "Wilanów": {
+    "lat": 52.165,
+    "lon": 21.09,
+    "typ": "dzielnica"
+  },
+  "Włochy": {
+    "lat": 52.19,
+    "lon": 20.94,
+    "typ": "dzielnica"
   }
 }

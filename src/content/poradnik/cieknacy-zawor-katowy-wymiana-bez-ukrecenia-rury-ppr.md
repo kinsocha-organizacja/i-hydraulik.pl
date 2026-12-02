@@ -35,4 +35,4 @@ Nowy zawór miałem ze sobą, bo zawsze wożę je w samochodzie. Najpierw zakrę
 
 Z mojego doświadczenia kulowe zawory kątowe są przeważnie awaryjne: nawet po dwóch latach od zamontowania pojawiają się kłopoty z ich zamknięciem. Lepsze są zawory grzybkowe albo ceramiczne.
 
-Jestem hydraulikiem z ponad dwudziestoletnim doświadczeniem. Hydraulik Warszawa: w różnych naprawach hydraulicznych pomogę w każdej dzielnicy, zadzwoń pod numer **511 323 123**. Zawory wymieniam w kamienicach [w Śródmieściu](/hydrauliksrodmiescie), w starszych blokach [na Mokotowie](/hydraulikmokotow) i w nowych osiedlach [na Woli](/hydraulikwola).
+Jestem hydraulikiem z ponad dwudziestoletnim doświadczeniem. Hydraulik Warszawa: w różnych naprawach hydraulicznych pomogę w każdej dzielnicy, zadzwoń pod numer **511 323 123**. Zawory wymieniam w kamienicach [w Śródmieściu](/hydrauliksrodmiescie), w domach i willach [we Włochach](/hydraulikwlochy) i w nowych osiedlach [na Woli](/hydraulikwola).

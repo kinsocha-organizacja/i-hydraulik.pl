@@ -14,5 +14,9 @@
   "hydraulikursynow": { "miejsce": "Ursynów", "anchor": "na Ursynowie", "kafle": [] },
   "hydraulikwawer": { "miejsce": "Wawer", "anchor": "w Wawrze", "kafle": [] },
   "hydraulikwola": { "miejsce": "Wola", "anchor": "na Woli", "kafle": [] },
+  "hydraulikursus": { "miejsce": "Ursus", "anchor": "w Ursusie", "kafle": [] },
+  "hydraulikwesola": { "miejsce": "Wesoła", "anchor": "w Wesołej", "kafle": [] },
+  "hydraulikwilanow": { "miejsce": "Wilanów", "anchor": "w Wilanowie", "kafle": [] },
+  "hydraulikwlochy": { "miejsce": "Włochy", "anchor": "we Włochach", "kafle": [] },
   "hydraulikzoliborz": { "miejsce": "Żoliborz", "anchor": "na Żoliborzu", "kafle": ["cieknacy-korek-automatyczny-w-zlewie", "urwana-wylewka-wymiana-baterii-z-elastyczna-wylewka"] }
 }

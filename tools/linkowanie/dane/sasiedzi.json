@@ -2,7 +2,7 @@
   "Anin": [
     "hydraulikwawer",
     "hydraulikrembertow",
-    "hydraulikpragapoludnie"
+    "hydraulikwesola"
   ],
   "Białołęka": [
     "hydraulikbielany",
@@ -17,12 +17,12 @@
   "Mokotów": [
     "hydraulikochota",
     "hydrauliksrodmiescie",
-    "hydraulikursynow"
+    "hydraulikwilanow"
   ],
   "Rembertów": [
+    "hydraulikwesola",
     "hydraulikwawer",
-    "hydraulikpragapoludnie",
-    "hydrauliktargowek"
+    "hydraulikpragapoludnie"
   ],
   "Targówek": [
     "hydraulikpragapolnoc",
@@ -30,14 +30,14 @@
     "hydraulikpragapoludnie"
   ],
   "Ursynów": [
+    "hydraulikwilanow",
     "hydraulikmokotow",
-    "hydraulikochota",
-    "hydrauliksrodmiescie"
+    "hydraulikochota"
   ],
   "Wawer": [
     "hydraulikrembertow",
-    "hydraulikpragapoludnie",
-    "hydraulikmokotow"
+    "hydraulikwesola",
+    "hydraulikwilanow"
   ],
   "Wola": [
     "hydraulikochota",
@@ -51,8 +51,8 @@
   ],
   "Ochota": [
     "hydraulikwola",
-    "hydrauliksrodmiescie",
-    "hydraulikmokotow"
+    "hydraulikwlochy",
+    "hydrauliksrodmiescie"
   ],
   "Bródno": [
     "hydrauliktargowek",
@@ -75,9 +75,9 @@
     "hydraulikpragapoludnie"
   ],
   "Stara Miłosna": [
+    "hydraulikwesola",
     "hydraulikwawer",
-    "hydraulikrembertow",
-    "hydraulikpragapoludnie"
+    "hydraulikrembertow"
   ],
   "Marki": [],
   "Saska Kępa": [
@@ -93,6 +93,21 @@
   "Śródmieście": [
     "hydraulikpragapolnoc",
     "hydraulikochota",
+    "hydraulikwola"
+  ],
+  "Ursus": [
+    "hydraulikwlochy",
+    "hydraulikwola",
+    "hydraulikochota"
+  ],
+  "Wilanów": [
+    "hydraulikursynow",
+    "hydraulikmokotow",
+    "hydraulikwawer"
+  ],
+  "Włochy": [
+    "hydraulikochota",
+    "hydraulikursus",
     "hydraulikwola"
   ]
 }
