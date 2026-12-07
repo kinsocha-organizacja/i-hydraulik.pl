@@ -1,0 +1,231 @@
+---
+import PoradnikLayout from "../../layouts/PoradnikLayout.astro";
+
+const title = "Ile kosztuje hydraulik w Warszawie? Co wchodzi w cenę";
+const h1 = "Ile kosztuje hydraulik w Warszawie i z czego składa się rachunek?";
+const description =
+  "Cena usługi i materiałów podawana osobno przez telefon, bez opłaty za dojazd. Minimalna wartość wizyty to 350 zł. Co zmienia kwotę i jak opisać usterkę.";
+
+const faq = [
+  {
+    q: "Ile kosztuje wizyta hydraulika w Warszawie?",
+    a: "Minimalna wartość usługi podczas jednej wizyty wynosi 350 zł. Materiały liczę osobno. Cenę konkretnej naprawy podaję przez telefon po opisie usterki: 511 323 123.",
+  },
+  {
+    q: "Czy hydraulik dolicza opłatę za dojazd?",
+    a: "Nie doliczam opłaty za dojazd. Rachunek ma dwie pozycje: usługę i materiały.",
+  },
+  {
+    q: "Dlaczego drobna naprawa kosztuje 350 zł?",
+    a: "Tyle wynosi minimalna wartość usługi podczas jednej wizyty. Drobna praca kosztuje mniej, gdy wykonuję ją razem z inną usługą. Wymiana silikonu kosztuje wtedy 200 zł.",
+  },
+  {
+    q: "Czy cena może się zmienić po przyjeździe hydraulika?",
+    a: "Jeśli na miejscu okaże się, że usterka jest inna niż opisana przez telefon, podaję aktualną cenę przed rozpoczęciem pracy.",
+  },
+  {
+    q: "Czy wieczorem, w weekend i w święta hydraulik jest droższy?",
+    a: "Po 22:00, w weekendy i w święta cena może być wyższa niż w dni robocze w ciągu dnia. Zawsze podaję ją przez telefon przed przyjazdem.",
+  },
+  {
+    q: "Czy za usługę hydrauliczną dostanę paragon albo fakturę?",
+    a: "Tak. Wystawiam paragon albo fakturę. Dokument dostaje każdy klient: mieszkaniec, firma i wspólnota.",
+  },
+];
+
+const articleLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: h1,
+  description,
+  author: { "@type": "Organization", name: "i Hydraulik" },
+  publisher: {
+    "@type": "Organization",
+    name: "i Hydraulik",
+    logo: { "@type": "ImageObject", url: "https://i-hydraulik.pl/favicon.svg" },
+  },
+  mainEntityOfPage: "https://i-hydraulik.pl/poradnik/ile-kosztuje-hydraulik-rachunek",
+  datePublished: "2026-12-07T23:41:26+01:00",
+  dateModified: "2026-12-07T23:41:26+01:00",
+};
+
+const faqLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faq.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
+---
+
+<PoradnikLayout title={title} description={description}>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(articleLd)} />
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(faqLd)} />
+
+  <div class="article-wrap">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Ścieżka">
+        <a href="/">Start</a> <span>/</span>
+        <a href="/poradnik">Poradnik</a> <span>/</span>
+        <span>Ile kosztuje hydraulik</span>
+      </nav>
+
+      <article class="article">
+        <span class="article__tag">Ceny i rozliczenie</span>
+        <h1>{h1}</h1>
+        <p class="article__lead">
+          Rachunek za hydraulika ma u mnie dwie pozycje: usługę i materiały. Obie kwoty podaję przez telefon, zanim przyjadę. Niżej opisuję, jak je liczę, ile wynosi najmniejsza kwota za wizytę i kiedy cena może się zmienić.
+        </p>
+
+        <div class="article__content">
+          <p>
+            Gdy ktoś pyta o cenę, proszę najpierw o opis usterki. Bez opisu mogę podać tylko kwotę, od której zaczyna się wizyta. Z opisem i zdjęciem podaję cenę konkretnej naprawy.
+          </p>
+
+          <h2>Usługa i materiały to dwie osobne kwoty</h2>
+          <p>
+            Usługa to praca, którą wykonuję na miejscu: wymiana baterii, naprawa spłuczki, wymiana syfonu albo zaworu. Materiały to części, które zostają w instalacji, na przykład wężyki, zawory kątowe, uszczelki albo nowy syfon.
+          </p>
+          <p>
+            Podaję te kwoty osobno, żeby było widać, ile kosztuje praca, a ile części. Części do typowych napraw wożę w aucie. Jeśli baterię albo inną część masz już kupioną, powiedz o tym w rozmowie. W wycenie zostaje wtedy usługa i te materiały, których brakuje.
+          </p>
+
+          <h2>Za dojazd nie doliczam</h2>
+          <p>
+            Nie doliczam opłaty za dojazd. W rachunku nie ma takiej pozycji. Płacisz za usługę i za materiały.
+          </p>
+
+          <h2>Minimalna wartość wizyty: 350 zł</h2>
+          <p>
+            Minimalna wartość usługi podczas jednej wizyty wynosi 350 zł. Tyle kosztuje więc także drobna praca, do której przyjeżdżam osobno. Od tej kwoty zaczynają się ceny <a href="/wymiana-baterii">montażu baterii</a> i <a href="/naprawa-spluczki-wc">naprawy spłuczki</a>.
+          </p>
+          <p>
+            Niektóre drobne prace kosztują mniej, gdy wykonuję je razem z inną usługą. Przykładem jest wymiana silikonu. Kosztuje 200 zł, jeśli robię ją podczas tej samej wizyty co inną usługę. Wymiana toalety za 450 zł i wymiana silikonu za 200 zł to łącznie 650 zł. Jeśli przyjeżdżam wyłącznie do wymiany silikonu, usługa kosztuje 350 zł, zgodnie z minimalną wartością wizyty.
+          </p>
+          <div class="limity-wrap">
+            <table class="limity">
+              <thead>
+                <tr>
+                  <th scope="col">Co robię podczas jednej wizyty</th>
+                  <th scope="col">Cena usługi</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Wymiana toalety i wymiana silikonu</th>
+                  <td>450 zł + 200 zł = 650 zł</td>
+                </tr>
+                <tr>
+                  <th scope="row">Sama wymiana silikonu</th>
+                  <td>350 zł</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Kwoty w tabeli dotyczą usługi. Materiały liczę osobno. Kilka drobnych prac lepiej więc zgłosić razem i zrobić podczas jednej wizyty.
+          </p>
+
+          <h2>Od czego zależy cena naprawy</h2>
+          <p>
+            Cena zależy od kilku rzeczy: rodzaju usterki, zakresu pracy, potrzebnych części i terminu.
+          </p>
+          <p>
+            Zakres bywa większy, niż wynika z pierwszego opisu. Do wymiany baterii dochodzi czasem wymiana zaworów kątowych, jeśli stare nie zamykają wody. Znaczenie ma też dostęp. Syfon pod umywalką jest na wierzchu. Do syfonu wanny w zabudowie trzeba najpierw dojść, a sposób dojścia ustalam przed pracą.
+          </p>
+
+          <h2>Po 22:00, w weekendy i w święta</h2>
+          <p>
+            Po 22:00, w weekendy i w święta cena może być wyższa niż w dni robocze w ciągu dnia. Podaję ją przez telefon przed przyjazdem, tak samo jak w zwykły dzień.
+          </p>
+
+          <h2>Gdy usterka jest inna niż w opisie</h2>
+          <p>
+            Cenę przez telefon podaję na podstawie opisu. Na miejscu bywa inaczej: cieknie zawór, a nie wężyk, albo pod zlewem jest stara instalacja, której na zdjęciu nie było widać.
+          </p>
+          <p>
+            Jeśli na miejscu okaże się, że usterka jest inna niż opisana przez telefon, podaję aktualną cenę przed rozpoczęciem pracy.
+          </p>
+
+          <h2>Jak opisać usterkę, żeby wycena była trafna</h2>
+          <p>
+            Im dokładniejszy opis, tym mniejsza szansa, że cena zmieni się na miejscu. W rozmowie pytam o kilka rzeczy:
+          </p>
+          <ul>
+            <li>co się dzieje: cieknie, kapie, nie leci woda, spłuczka nie spłukuje,</li>
+            <li>gdzie: pod zlewem, przy spłuczce, przy baterii, przy wodomierzu,</li>
+            <li>od kiedy i czy ktoś już coś przy tym naprawiał,</li>
+            <li>czy nową baterię albo inne części masz już kupione.</li>
+          </ul>
+          <p>
+            Najwięcej daje zdjęcie. Jedno z bliska, drugie z dalszej odległości, żeby było widać całą szafkę albo całą armaturę. Na zdjęciu widzę rodzaj zaworów, wężyków i syfonu, więc wiem, jakie części zabrać.
+          </p>
+
+          <h2>Paragon albo faktura</h2>
+          <p>
+            Za usługę wystawiam paragon albo fakturę. Dokument dostaje każdy klient: mieszkaniec, firma i wspólnota.
+          </p>
+          <p>
+            W bloku część napraw należy do administracji i to ona za nie płaci. Zanim zlecisz naprawę, sprawdź, <a href="/poradnik/kto-naprawia-instalacje-w-bloku">kto naprawia instalację w bloku</a>.
+          </p>
+        </div>
+
+        <section class="article__faq" aria-label="Najczęstsze pytania">
+          <h2>Najczęściej zadawane pytania</h2>
+          {faq.map((item) => (
+            <details class="faq-item">
+              <summary>{item.q}</summary>
+              <div class="faq-item__a"><p>{item.a}</p></div>
+            </details>
+          ))}
+        </section>
+
+        <div class="article__cta">
+          <div>
+            <strong>Chcesz znać cenę naprawy? Zadzwoń: 511 323 123</strong>
+            <span>Hydraulik Warszawa i okolice — cenę usługi i materiałów podaję przez telefon.</span>
+          </div>
+          <a class="btn-new btn-new--primary" href="tel:+48511323123">📞 Zadzwoń teraz</a>
+        </div>
+      </article>
+    </div>
+  </div>
+
+  <style is:global>
+    .article__content .limity-wrap {
+      margin: 0 0 18px;
+      overflow-x: auto;
+      border: 1px solid var(--line, #e7ded5);
+      border-radius: var(--radius-md, 18px);
+      background: var(--card, rgba(255, 255, 255, 0.86));
+    }
+    .article__content .limity {
+      width: 100%;
+      min-width: 480px;
+      border-collapse: collapse;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+    .article__content .limity th,
+    .article__content .limity td {
+      padding: 12px 16px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line, #e7ded5);
+    }
+    .article__content .limity thead th {
+      color: var(--ink, #181b35);
+      background: var(--blue-soft, #eaf2ff);
+    }
+    .article__content .limity tbody th {
+      color: var(--ink, #181b35);
+      font-weight: 700;
+    }
+    .article__content .limity tbody tr:last-child th,
+    .article__content .limity tbody tr:last-child td {
+      border-bottom: 0;
+    }
+  </style>
+</PoradnikLayout>
