@@ -18,5 +18,6 @@
   "hydraulikwesola": { "miejsce": "Wesoła", "anchor": "w Wesołej", "kafle": [] },
   "hydraulikwilanow": { "miejsce": "Wilanów", "anchor": "w Wilanowie", "kafle": [] },
   "hydraulikwlochy": { "miejsce": "Włochy", "anchor": "we Włochach", "kafle": [] },
+  "hydraulikzabki": { "miejsce": "Ząbki", "anchor": "w Ząbkach", "kafle": [] },
   "hydraulikzoliborz": { "miejsce": "Żoliborz", "anchor": "na Żoliborzu", "kafle": ["cieknacy-korek-automatyczny-w-zlewie", "urwana-wylewka-wymiana-baterii-z-elastyczna-wylewka"] }
 }

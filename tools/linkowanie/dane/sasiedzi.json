@@ -79,7 +79,12 @@
     "hydraulikwawer",
     "hydraulikrembertow"
   ],
-  "Marki": [],
+  "Marki": [
+    "hydraulikzabki"
+  ],
+  "Ząbki": [
+    "hydraulikmarki"
+  ],
   "Saska Kępa": [
     "hydraulikpragapoludnie",
     "hydrauliksrodmiescie",

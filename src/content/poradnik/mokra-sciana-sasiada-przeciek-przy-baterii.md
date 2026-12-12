@@ -2,7 +2,7 @@
 title: "Naprawa hydrauliki w Markach — przeciek przy baterii w łazience"
 description: "Wilgoć po stronie sąsiada bez śladu awarii w łazience. Interwencja hydraulika w Markach: jak niezabezpieczona szczelina przy mimośrodzie baterii zalewa przegrodę — i jak to naprawić bez kucia."
 pubDate: 2026-06-16T01:18:40
-updatedDate: 2026-11-01T15:25:06
+updatedDate: 2026-12-12T18:42:17
 author: "i Hydraulik"
 category: "Przecieki"
 readingTime: 3
@@ -52,6 +52,6 @@ Wilgoć u sąsiada to tylko jeden z objawów awarii wodnych. Kolejne, z różnyc
 
 ## Potrzebujesz fachowca od przecieków?
 
-Zajmuję się diagnostyką i usuwaniem przecieków, naprawami instalacji wodno-kanalizacyjnych oraz udrażnianiem rur na terenie Warszawy i okolic — w tym w Markach. Jeśli zauważyłeś u siebie wilgoć, której źródła nie potrafisz ustalić, albo masz problem z odpływem, pomogę znaleźć przyczynę i ją usunąć — bez zbędnego rozbierania łazienki.
+Zajmuję się diagnostyką i usuwaniem przecieków, naprawami instalacji wodno-kanalizacyjnych oraz udrażnianiem rur na terenie Warszawy i okolic — w tym w Markach i [w Ząbkach](/hydraulikzabki). Jeśli zauważyłeś u siebie wilgoć, której źródła nie potrafisz ustalić, albo masz problem z odpływem, pomogę znaleźć przyczynę i ją usunąć — bez zbędnego rozbierania łazienki.
 
 Zadzwoń **511 323 123**, a umówimy dogodny termin oględzin. Im szybciej znajdziemy źródło problemu, tym mniejszy i tańszy okazuje się remont.

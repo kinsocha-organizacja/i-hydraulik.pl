@@ -2,6 +2,7 @@
 title: "Przeniesienie zlewu w kuchni — przeróbka instalacji wodnej w mieszkaniu w Markach"
 description: "Zmiana układu kuchni to prawie zawsze także przeróbka instalacji wodnej. Nowe rury w bruzdach, połączenia zgrzewane, podejścia zakończone zaworami odcinającymi — realizacja z Marek przy ul. Kosynierów."
 pubDate: 2026-08-22T11:47:39
+updatedDate: 2026-12-12T18:47:53
 author: "i Hydraulik"
 category: "Instalacje wodne"
 readingTime: 3
@@ -45,4 +46,4 @@ Gotowe podejścia zakończone zaworami odcinającymi — dokładnie tam, gdzie s
 
 Na koniec puściłem wodę i sprawdziłem szczelność każdego połączenia. Sucho. Bruzdy zostają teraz do zaprawienia — tym zajmie się ekipa remontowa przy układaniu nowych płytek.
 
-Planujesz remont kuchni z przeniesieniem zlewu albo inną przeróbkę instalacji wodnej? Zadzwoń: **511 323 123** — obejrzę, wycenię przed pracą i zrobię tak, żeby po zabudowie mebli nic Cię już nie zaskoczyło. Pracuję w Markach i sąsiednich miejscowościach — dojeżdżam też do Zielonki, Wołomina, Wyszkowa, Radzymina, Legionowa i Nieporętu.
+Planujesz remont kuchni z przeniesieniem zlewu albo inną przeróbkę instalacji wodnej? Zadzwoń: **511 323 123** — obejrzę, wycenię przed pracą i zrobię tak, żeby po zabudowie mebli nic Cię już nie zaskoczyło. Pracuję w Markach i sąsiednich miejscowościach — dojeżdżam też do [Ząbek](/hydraulikzabki), Zielonki, Wołomina, Wyszkowa, Radzymina, Legionowa i Nieporętu.
