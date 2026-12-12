@@ -16,7 +16,9 @@
       "WebFetch",
       "ClaudeInChromeDomain(localhost:4321)",
       "ClaudeInChromeDomain(i-hydraulik.pl)",
-      "Bash(awk '{print $1}')"
+      "Bash(awk '{print $1}')",
+      "Bash(git mv *)",
+      "Bash(sed -i 's/zaciety-zawor-katowy-wymiana-bez-ukrecenia-rury-ppr/cieknacy-zawor-katowy-wymiana-bez-ukrecenia-rury-ppr/g' tools/linkowanie/dane/artykuly.json tools/linkowanie/dane/strony.json src/pages/hydraulikochota.astro)"
     ],
     "ask": [
       "Bash(git push:*)",
