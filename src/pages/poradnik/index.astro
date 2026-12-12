@@ -1,9 +1,48 @@
 ---
+import { readdirSync, readFileSync } from "node:fs";
 import { getCollection } from "astro:content";
 import PoradnikLayout from "../../layouts/PoradnikLayout.astro";
 
-const articles = (await getCollection("poradnik"))
-  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const zKolekcji = (await getCollection("poradnik")).map((wpis) => ({
+  slug: wpis.slug,
+  title: wpis.data.title,
+  description: wpis.data.description,
+  category: wpis.data.category,
+  pubDate: wpis.data.pubDate,
+  readingTime: wpis.data.readingTime,
+  hero: wpis.data.hero,
+  heroAlt: wpis.data.heroAlt,
+}));
+
+// Artykuły zapisane jako osobne strony .astro nie należą do kolekcji,
+// więc dane do kafla odczytujemy z nagłówka pliku.
+const folder = "src/pages/poradnik";
+const pominiete = ["index.astro", "[...slug].astro", "awarie-hydrauliczne-woda-kanalizacja-co.astro"];
+const pole = (kod, nazwa) => {
+  const m = kod.match(new RegExp(`const ${nazwa}\\s*=\\s*"((?:[^"\\\\]|\\\\.)*)"`));
+  return m ? JSON.parse(`"${m[1]}"`) : undefined;
+};
+const osobneStrony = readdirSync(folder)
+  .filter((plik) => plik.endsWith(".astro") && !pominiete.includes(plik))
+  .map((plik) => {
+    const kod = readFileSync(`${folder}/${plik}`, "utf-8");
+    const data = kod.match(/datePublished:\s*"([^"]+)"/);
+    const tag = kod.match(/class="article__tag">([^<{]+)</);
+    return {
+      slug: plik.replace(/\.astro$/, ""),
+      title: pole(kod, "title"),
+      description: pole(kod, "description"),
+      category: tag ? tag[1].trim() : "Poradnik",
+      pubDate: data ? new Date(data[1]) : undefined,
+      readingTime: undefined,
+      hero: pole(kod, "hero"),
+      heroAlt: pole(kod, "heroAlt"),
+    };
+  })
+  .filter((a) => a.title && a.description && a.pubDate);
+
+const articles = [...zKolekcji, ...osobneStrony]
+  .sort((a, b) => b.pubDate.valueOf() - a.pubDate.valueOf());
 
 const formatter = new Intl.DateTimeFormat("pl-PL", {
   day: "2-digit",
@@ -36,24 +75,26 @@ const formatter = new Intl.DateTimeFormat("pl-PL", {
         {
           articles.map((article) => (
             <article class="blog-card">
-              <a class="blog-card__media" href={`/poradnik/${article.slug}`}>
-                <img
-                  src={article.data.hero}
-                  alt={article.data.heroAlt}
-                  width="400"
-                  height="225"
-                  loading="lazy"
-                />
-              </a>
+              {article.hero && (
+                <a class="blog-card__media" href={`/poradnik/${article.slug}`}>
+                  <img
+                    src={article.hero}
+                    alt={article.heroAlt}
+                    width="400"
+                    height="225"
+                    loading="lazy"
+                  />
+                </a>
+              )}
               <div class="blog-card__body">
-                <span class="blog-tag">{article.data.category}</span>
+                <span class="blog-tag">{article.category}</span>
                 <h3>
-                  <a href={`/poradnik/${article.slug}`}>{article.data.title}</a>
+                  <a href={`/poradnik/${article.slug}`}>{article.title}</a>
                 </h3>
-                <p class="blog-card__excerpt">{article.data.description}</p>
+                <p class="blog-card__excerpt">{article.description}</p>
                 <div class="blog-meta">
-                  <span>📅 {formatter.format(article.data.pubDate)}</span>
-                  <span>⏱ {article.data.readingTime} min</span>
+                  <span>📅 {formatter.format(article.pubDate)}</span>
+                  {article.readingTime && <span>⏱ {article.readingTime} min</span>}
                 </div>
                 <a class="blog-card__more" href={`/poradnik/${article.slug}`}>
                   Czytaj więcej →

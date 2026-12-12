@@ -1,0 +1,175 @@
+---
+import PoradnikLayout from "../../layouts/PoradnikLayout.astro";
+
+const title = "Wymiana grzejnika w bloku: zgoda, woda z pionu, koszt";
+const h1 = "Wymiana grzejnika w bloku – od zgody administracji do montażu";
+const description =
+  "Wymiana grzejnika w bloku krok po kroku: zgoda administracji, zamknięcie zaworów albo spuszczenie wody z pionu, dobór mocy i podłączenia, składniki kosztu.";
+
+const faq = [
+  {
+    q: "Czy na wymianę grzejnika w bloku potrzebna jest zgoda spółdzielni albo wspólnoty?",
+    a: "Zwykle tak. Instalacja centralnego ogrzewania jest wspólna dla budynku, więc wymianę zgłasza się administracji na piśmie. W odpowiedzi administracja podaje wymaganą moc grzejnika i termin pracy.",
+  },
+  {
+    q: "Czy do wymiany grzejnika trzeba spuszczać wodę z pionu?",
+    a: "Nie zawsze. Jeśli grzejnik ma sprawny zawór na zasilaniu i na powrocie, wystarczy je zamknąć i opróżnić sam grzejnik. Wodę z pionu spuszcza się wtedy, gdy zaworu na powrocie nie ma albo stare zawory przepuszczają.",
+  },
+  {
+    q: "Kto spuszcza wodę z pionu centralnego ogrzewania?",
+    a: "Obsługa budynku, bo zawory pionu są w piwnicy albo w węźle cieplnym. Termin ustala się z administracją. Ona też napełnia pion po zakończeniu pracy.",
+  },
+  {
+    q: "Czy grzejnik można wymienić w sezonie grzewczym?",
+    a: "Można, jeśli grzejnik ma dwa sprawne zawory albo administracja zgodzi się opróżnić pion. Bez tej zgody wymianę planuje się po zakończeniu sezonu. Cieknący grzejnik zgłasza się od razu.",
+  },
+  {
+    q: "Ile kosztuje wymiana grzejnika w bloku?",
+    a: "Na koszt składają się usługa, materiały i opłata administracji za spuszczenie wody z pionu, jeśli jest pobierana. Cenę usługi i materiałów podaję przez telefon po obejrzeniu zdjęcia grzejnika z podejściami: 511 323 123.",
+  },
+  {
+    q: "Czy mogę założyć większy grzejnik niż dotychczas?",
+    a: "Dopiero po uzgodnieniu z administracją. Większy grzejnik zabiera z pionu więcej ciepła i może pogorszyć grzanie w mieszkaniach na tym samym pionie.",
+  },
+];
+
+const articleLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: h1,
+  description,
+  author: { "@type": "Organization", name: "i Hydraulik" },
+  publisher: {
+    "@type": "Organization",
+    name: "i Hydraulik",
+    logo: { "@type": "ImageObject", url: "https://i-hydraulik.pl/favicon.svg" },
+  },
+  mainEntityOfPage: "https://i-hydraulik.pl/poradnik/wymiana-grzejnika-blok",
+  datePublished: "2026-12-12T16:23:47+01:00",
+  dateModified: "2026-12-12T16:23:47+01:00",
+};
+
+const faqLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faq.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
+---
+
+<PoradnikLayout title={title} description={description}>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(articleLd)} />
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(faqLd)} />
+
+  <div class="article-wrap">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Ścieżka">
+        <a href="/">Start</a> <span>/</span>
+        <a href="/poradnik">Poradnik</a> <span>/</span>
+        <span>Wymiana grzejnika w bloku</span>
+      </nav>
+
+      <article class="article">
+        <span class="article__tag">Centralne ogrzewanie</span>
+        <h1>{h1}</h1>
+        <p class="article__lead">
+          Grzejnik w bloku jest podłączony do pionu, z którego korzystają też sąsiedzi. Dlatego jego wymianę zaczyna się od rozmowy z administracją, a dopiero potem umawia się hydraulika. Niżej opisuję całą kolejność: zgoda, odcięcie grzejnika od instalacji, dobór nowego i montaż.
+        </p>
+
+        <div class="article__content">
+          <h2>Najpierw administracja</h2>
+          <p>
+            Instalacja centralnego ogrzewania jest wspólna dla całego budynku. Spółdzielnia albo wspólnota zwykle wymaga pisemnego zgłoszenia wymiany. W odpowiedzi podaje warunki: jaki grzejnik wolno założyć, w jakim terminie i kto spuszcza wodę z pionu. Podział obowiązków opisałem w artykule o tym, <a href="/poradnik/kto-naprawia-instalacje-w-bloku">kto naprawia instalację w bloku</a>.
+          </p>
+          <p>
+            Jeśli na grzejniku jest podzielnik kosztów ogrzewania, nie zdejmuj go samodzielnie. Podzielnik ma plombę. Przekłada go firma, która rozlicza ciepło w budynku, a termin jej wizyty ustala się przez administrację.
+          </p>
+
+          <h2>Jak odciąć grzejnik od instalacji</h2>
+          <p>
+            Żeby zdjąć grzejnik, trzeba zatrzymać wodę w jego podejściach. Sposób zależy od tego, jakie zawory są przy grzejniku.
+          </p>
+
+          <h3>Grzejnik ma dwa sprawne zawory</h3>
+          <p>
+            Nowsze instalacje mają zawór na zasilaniu i zawór na powrocie. Oba odcinają obieg wody przez grzejnik. Po ich zamknięciu spuszczam wodę z samego grzejnika i zdejmuję go bez ruszania pionu. Jest jeden warunek: oba zawory muszą trzymać. Stary zawór, którego nikt nie zamykał od lat, może przepuszczać, więc sprawdzam to, zanim odkręcę grzejnik.
+          </p>
+
+          <h3>Grzejnik nie ma zaworu na powrocie</h3>
+          <p>
+            W starszych blokach grzejnik żeliwny ma często tylko jeden zawór albo nie ma żadnego. Wtedy trzeba spuścić wodę z pionu. Robi to obsługa budynku, bo zawory pionu są w piwnicy albo w węźle cieplnym. Na czas pracy grzejniki na tym pionie nie grzeją w żadnym mieszkaniu. Po napełnieniu pionu instalację trzeba odpowietrzyć.
+          </p>
+
+          <h3>Zamrażanie rur</h3>
+          <p>
+            Trzeci sposób to zamrożenie wody w podejściach do grzejnika. W rurze powstaje korek z lodu, który na czas pracy zatrzymuje wodę, więc pionu nie trzeba opróżniać. Na tę metodę także potrzebna jest zgoda administracji.
+          </p>
+
+          <h2>Kiedy wymieniać: po sezonie grzewczym</h2>
+          <p>
+            Najprościej wymienić grzejnik po zakończeniu sezonu grzewczego. Spuszczenie wody z pionu nikomu wtedy nie wyłącza ogrzewania, a administracja łatwiej wyznacza termin. W sezonie może odmówić opróżnienia pionu albo dać na pracę tylko kilka godzin.
+          </p>
+          <p>
+            Cieknący grzejnik to inna sprawa. Taką awarię zgłasza się od razu, bez czekania do lata.
+          </p>
+
+          <h2>Jaki grzejnik kupić</h2>
+          <p>
+            Liczą się dwie rzeczy: moc i podłączenie.
+          </p>
+          <p>
+            Moc nowego grzejnika powinna odpowiadać mocy starego. Instalacja w bloku jest wyregulowana pod grzejniki z projektu. Dużo większy grzejnik zabiera z pionu więcej ciepła i może pogorszyć grzanie u sąsiadów, dlatego administracja często sama podaje wymaganą moc. Z nią uzgodnij też materiał grzejnika, bo nie każdy pasuje do instalacji zasilanej z sieci miejskiej.
+          </p>
+          <p>
+            Stary grzejnik żeliwny ma podłączenie z boku. Nowy grzejnik płytowy może mieć podłączenie z boku albo od dołu, a odległość między przyłączami bywa inna niż w starym. Jeśli rozstaw się nie zgadza, podejścia trzeba przerobić. Przed zakupem zmierz odległość między rurami i wyślij mi zdjęcie całego grzejnika razem z podejściami. Na tej podstawie podpowiem, jaki model pasuje do istniejących rur.
+          </p>
+
+          <h2>Jak wygląda wymiana</h2>
+          <p>
+            Zaczynam od zamknięcia zaworów albo czekam, aż obsługa budynku opróżni pion. Spuszczam wodę z grzejnika, odkręcam go i zdejmuję ze ściany. Potem mocuję wieszaki, zawieszam nowy grzejnik i podłączam go do podejść. Na zasilaniu zakładam zawór z głowicą termostatyczną, a na powrocie zawór odcinający.
+          </p>
+          <p>
+            Zawór na powrocie zakładam także tam, gdzie wcześniej go nie było. Jeśli za kilka lat trzeba będzie zdjąć grzejnik do malowania ściany, wystarczy zamknąć oba zawory i pion zostaje pełny.
+          </p>
+          <p>
+            Po napełnieniu instalacji odpowietrzam grzejnik i sprawdzam każde połączenie, czy jest suche.
+          </p>
+
+          <h2>Z czego składa się koszt</h2>
+          <p>
+            Koszt wymiany ma kilka składników:
+          </p>
+          <ul>
+            <li>usługę, czyli zdjęcie starego grzejnika i montaż nowego,</li>
+            <li>materiały: grzejnik, zawory, wieszaki i złączki,</li>
+            <li>opłatę administracji za spuszczenie i napełnienie pionu, jeśli ją pobiera.</li>
+          </ul>
+          <p>
+            Opłatę za pion ustala spółdzielnia albo wspólnota, więc zapytaj o nią już przy zgłoszeniu. Cenę usługi i materiałów podaję przez telefon po obejrzeniu zdjęć. Zakres pracy jest mniejszy, gdy grzejnik ma sprawne zawory, a nowy model pasuje do istniejących podejść. Jak liczę obie kwoty, opisałem w artykule o tym, <a href="/poradnik/ile-kosztuje-hydraulik-rachunek">z czego składa się rachunek hydraulika</a>.
+          </p>
+        </div>
+
+        <section class="article__faq" aria-label="Najczęstsze pytania">
+          <h2>Najczęściej zadawane pytania</h2>
+          {faq.map((item) => (
+            <details class="faq-item">
+              <summary>{item.q}</summary>
+              <div class="faq-item__a"><p>{item.a}</p></div>
+            </details>
+          ))}
+        </section>
+
+        <div class="article__cta">
+          <div>
+            <strong>Chcesz wymienić grzejnik? Zadzwoń: 511 323 123</strong>
+            <span>Hydraulik Warszawa i okolice — wyślij zdjęcie grzejnika z podejściami, a podam cenę usługi i materiałów.</span>
+          </div>
+          <a class="btn-new btn-new--primary" href="tel:+48511323123">📞 Zadzwoń teraz</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</PoradnikLayout>
