@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="cer" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.6" stop-color="#eef1f4"/>
+      <stop offset="1" stop-color="#cfd6dd"/>
+    </linearGradient>
+    <linearGradient id="cerv" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d3d9e0"/>
+      <stop offset="0.35" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c3cad2"/>
+    </linearGradient>
+    <linearGradient id="chr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6f7882"/>
+      <stop offset="0.3" stop-color="#f4f6f8"/>
+      <stop offset="0.6" stop-color="#aab2bb"/>
+      <stop offset="1" stop-color="#5f6872"/>
+    </linearGradient>
+    <radialGradient id="bowl" cx="0.5" cy="0.2" r="0.9">
+      <stop offset="0" stop-color="#c9d1d9"/>
+      <stop offset="1" stop-color="#f3f5f7"/>
+    </radialGradient>
+  </defs>
+
+  <g stroke="#30363d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M104 150 h48 l-6 88 h-36 Z" fill="url(#cerv)"/>
+    <path d="M98 236 h60 v8 h-60 Z" fill="url(#cerv)"/>
+
+    <path d="M28 96 h200 c0 40 -34 62 -100 62 c-66 0 -100 -22 -100 -62 Z" fill="url(#cer)"/>
+    <path d="M20 82 h216 a6 6 0 0 1 6 6 v6 a6 6 0 0 1 -6 6 h-216 a6 6 0 0 1 -6 -6 v-6 a6 6 0 0 1 6 -6 Z" fill="url(#cer)"/>
+    <ellipse cx="128" cy="91" rx="84" ry="5" fill="url(#bowl)" stroke-width="2"/>
+
+    <rect x="116" y="60" width="24" height="24" rx="3" fill="url(#chr)"/>
+    <path d="M128 62 V34 c0 -14 34 -14 34 2 v10" fill="none" stroke="#30363d" stroke-width="15"/>
+    <path d="M128 62 V34 c0 -14 34 -14 34 2 v10" fill="none" stroke="url(#chr)" stroke-width="10"/>
+    <rect x="154" y="44" width="16" height="8" rx="2" fill="url(#chr)"/>
+    <rect x="98" y="35" width="32" height="10" rx="5" fill="#dfe3e7"/>
+  </g>
+
+  <path d="M44 106 c6 22 26 36 56 40" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.9"/>
+  <path d="M112 160 l-3 60" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.9"/>
+</svg>

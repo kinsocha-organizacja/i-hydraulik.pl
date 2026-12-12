@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d3dae1"/>
+    </linearGradient>
+    <linearGradient id="chr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4f6f8"/>
+      <stop offset="0.5" stop-color="#aab2bb"/>
+      <stop offset="1" stop-color="#5f6872"/>
+    </linearGradient>
+  </defs>
+
+  <g stroke="#30363d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="30" y="58" width="184" height="12" rx="3" fill="#aeb6bf"/>
+    <rect x="26" y="66" width="192" height="132" rx="6" fill="url(#panel)"/>
+    <path d="M46 78 v108 M64 78 v108 M82 78 v108 M100 78 v108 M118 78 v108 M136 78 v108 M154 78 v108 M172 78 v108 M190 78 v108" stroke-width="2" opacity="0.4"/>
+
+    <path d="M196 198 v22 h44" fill="none" stroke-width="13"/>
+    <path d="M196 198 v22 h44" fill="none" stroke="#c9982f" stroke-width="7"/>
+    <path d="M168 198 v40 h72" fill="none" stroke-width="13"/>
+    <path d="M168 198 v40 h72" fill="none" stroke="#c9982f" stroke-width="7"/>
+
+    <rect x="216" y="82" width="12" height="14" rx="2" fill="url(#chr)"/>
+    <rect x="226" y="72" width="22" height="34" rx="6" fill="#f4f6f8"/>
+    <path d="M232 80 v18 M238 80 v18 M244 80 v18" stroke-width="1.4" opacity="0.6"/>
+  </g>
+
+  <path d="M36 76 v108" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.9"/>
+</svg>

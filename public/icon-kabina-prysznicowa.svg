@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6f4fc"/>
+      <stop offset="0.5" stop-color="#bfe0f4"/>
+      <stop offset="1" stop-color="#9ccdea"/>
+    </linearGradient>
+    <linearGradient id="chr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6f7882"/>
+      <stop offset="0.3" stop-color="#f4f6f8"/>
+      <stop offset="0.6" stop-color="#aab2bb"/>
+      <stop offset="1" stop-color="#5f6872"/>
+    </linearGradient>
+    <linearGradient id="tray" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#cfd6dd"/>
+    </linearGradient>
+  </defs>
+
+  <g stroke="#30363d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M70 22 L196 22 L226 46 L226 214 L40 214 L40 46 Z" fill="#f3f6f8"/>
+    <path d="M70 22 V190 M196 22 V190" stroke-width="2" opacity="0.5"/>
+
+    <path d="M92 40 h30" fill="none" stroke-width="7"/>
+    <path d="M92 40 h30" fill="none" stroke="#c9d0d7" stroke-width="3"/>
+    <path d="M110 40 h28 l6 12 h-40 Z" fill="url(#chr)"/>
+
+    <path d="M40 46 H132 V214 H40 Z" fill="url(#glass)" fill-opacity="0.8"/>
+    <path d="M132 46 H226 V214 H132 Z" fill="url(#glass)" fill-opacity="0.8"/>
+
+    <rect x="36" y="40" width="194" height="9" rx="2" fill="url(#chr)"/>
+    <rect x="36" y="46" width="8" height="170" rx="2" fill="url(#chr)"/>
+    <rect x="222" y="46" width="8" height="170" rx="2" fill="url(#chr)"/>
+    <rect x="128" y="46" width="7" height="170" rx="2" fill="url(#chr)"/>
+
+    <rect x="142" y="112" width="8" height="40" rx="4" fill="url(#chr)"/>
+
+    <path d="M26 214 h204 l8 10 v14 a4 4 0 0 1 -4 4 h-212 a4 4 0 0 1 -4 -4 v-14 Z" fill="url(#tray)"/>
+  </g>
+
+  <g stroke="#2b8be0" stroke-width="2.5" stroke-linecap="round" opacity="0.85">
+    <path d="M110 60 l-5 22 M118 60 l-2 24 M126 60 l1 24 M134 60 l4 22 M114 94 l-3 20 M124 94 v22 M132 92 l4 20"/>
+  </g>
+
+  <g stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.8">
+    <path d="M56 70 L96 150 M68 62 L92 110"/>
+    <path d="M168 66 L208 146"/>
+  </g>
+</svg>
